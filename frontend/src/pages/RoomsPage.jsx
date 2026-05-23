@@ -43,36 +43,36 @@ export default function RoomsPage() {
       </div>
 
       {/* Filters */}
-      <div className="bg-white rounded-xl shadow-sm border border-gray-200 p-4 mb-6 flex flex-wrap gap-3 items-end">
-        <div>
+      <div className="bg-white rounded-xl shadow-sm border border-gray-200 p-4 mb-6 flex flex-wrap gap-3 items-end w-full">
+        <div className="flex-1 min-w-[110px]">
           <label className="block text-xs font-medium text-gray-600 mb-1">Piętro</label>
           <select value={filters.floor} onChange={e => setFilters({ ...filters, floor: e.target.value })}
-            className="border border-gray-300 rounded-lg px-3 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+            className="w-full border border-gray-300 rounded-lg px-3 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
             <option value="">Wszystkie</option>
             <option value="0">Parter</option>
             <option value="1">I piętro</option>
             <option value="2">II piętro</option>
           </select>
         </div>
-        <div>
+        <div className="flex-1 min-w-[110px]">
           <label className="block text-xs font-medium text-gray-600 mb-1">Min. pojemność</label>
           <input type="number" min="1" value={filters.minCapacity}
             onChange={e => setFilters({ ...filters, minCapacity: e.target.value })}
             placeholder="np. 10"
-            className="border border-gray-300 rounded-lg px-3 py-1.5 text-sm w-24 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full border border-gray-300 rounded-lg px-3 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
           />
         </div>
-        <div>
+        <div className="flex-1 min-w-[110px]">
           <label className="block text-xs font-medium text-gray-600 mb-1">Budynek</label>
           <select value={filters.building} onChange={e => setFilters({ ...filters, building: e.target.value })}
-            className="border border-gray-300 rounded-lg px-3 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+            className="w-full border border-gray-300 rounded-lg px-3 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
             <option value="">Wszystkie</option>
             <option value="A">Budynek A</option>
             <option value="B">Budynek B</option>
           </select>
         </div>
         <button onClick={fetchRooms}
-          className="flex items-center gap-2 bg-blue-600 text-white px-4 py-1.5 rounded-lg text-sm hover:bg-blue-700 transition-colors">
+          className="flex items-center gap-2 bg-blue-600 text-white px-4 py-1.5 rounded-lg text-sm hover:bg-blue-700 transition-colors self-end">
           <Search size={14} /> Szukaj
         </button>
       </div>

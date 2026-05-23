@@ -78,8 +78,8 @@ export default function AdminRoomsPage() {
         </button>
       </div>
 
-      <div className="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
-        <table className="w-full text-sm">
+      <div className="bg-white rounded-xl shadow-sm border border-gray-200 overflow-x-auto">
+        <table className="w-full text-sm min-w-[640px]">
           <thead className="bg-gray-50 border-b border-gray-200">
             <tr>
               {['Nazwa', 'Budynek', 'Piętro', 'Pojemność', 'Wyposażenie', 'Status', 'Akcje'].map(h => (
@@ -120,7 +120,7 @@ export default function AdminRoomsPage() {
       {/* Modal */}
       {modal && (
         <div className="fixed inset-0 bg-black/40 flex items-center justify-center z-50 p-4">
-          <div className="bg-white rounded-2xl w-full max-w-lg p-6 shadow-xl">
+          <div className="bg-white rounded-2xl w-full max-w-lg p-6 shadow-xl max-h-[90vh] overflow-y-auto">
             <h2 className="text-lg font-bold mb-4">{modal === 'create' ? 'Dodaj nową salę' : 'Edytuj salę'}</h2>
             <form onSubmit={handleSubmit} className="space-y-3">
               <input required placeholder="Nazwa sali" value={form.name}
