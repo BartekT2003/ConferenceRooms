@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "DefaultEndpointsProtocol=https;AccountName=confroomsstorage;AccountKey=zG/wXfJLP6SeUheMSG5kw+2HOZbQ3OZnedI1iQjNNgHT8gwEmnN+im3hYv3IfuO2vjzBicjF4U+Q+AStcS0MuA==;EndpointSuffix=core.windows.net",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "SendGrid__ApiKey": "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",
+    "SendGrid__FromEmail": "talbart2003@gmail.com",
+    "SendGrid__FromName": "Conference Rooms",
+    "SqlConnectionString": "Server=tcp:confroomsserver.database.windows.net,1433;Initial Catalog=confroomsdb;Persist Security Info=False;User ID=admin1;Password=zaq1@WSX;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+  }
+}

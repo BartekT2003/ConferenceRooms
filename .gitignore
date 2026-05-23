@@ -1,0 +1,14 @@
+# Secrets - never commit
+backend/appsettings.json
+
+# Build outputs
+backend/bin/
+backend/obj/
+backend/publish/
+frontend/dist/
+frontend/node_modules/
+
+# IDE
+.vs/
+.vscode/
+*.user

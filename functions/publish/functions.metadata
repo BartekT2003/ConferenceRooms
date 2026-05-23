@@ -1,0 +1,40 @@
+[
+  {
+    "name": "SendReservationReminders",
+    "scriptFile": "ConferenceRooms.Functions.dll",
+    "entryPoint": "NotificationFunction.Functions.ReminderFunction.Run",
+    "language": "dotnet-isolated",
+    "properties": {
+      "IsCodeless": false
+    },
+    "bindings": [
+      {
+        "name": "timerInfo",
+        "direction": "In",
+        "type": "timerTrigger",
+        "schedule": "0 0 * * * *",
+        "properties": {}
+      }
+    ]
+  },
+  {
+    "name": "ProcessEmailQueue",
+    "scriptFile": "ConferenceRooms.Functions.dll",
+    "entryPoint": "ConferenceRooms.Functions.EmailQueueFunction.Run",
+    "language": "dotnet-isolated",
+    "properties": {
+      "IsCodeless": false
+    },
+    "bindings": [
+      {
+        "name": "messageText",
+        "direction": "In",
+        "type": "queueTrigger",
+        "dataType": "String",
+        "queueName": "email-notifications",
+        "connection": "AzureWebJobsStorage",
+        "properties": {}
+      }
+    ]
+  }
+]
